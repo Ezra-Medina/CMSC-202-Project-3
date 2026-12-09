@@ -1,8 +1,4 @@
 # CMSC-202-Project-3
-I’m reviewing the project classes and existing README to produce an accurate overview, then I’ll add it to the repository.# CMSC-202-Project-3
-
-A command-line text editor written in C++ for a CMSC 202 project at UMBC. It uses linked lists to represent a document and provides basic editing and file operations through an interactive menu.
-
 ## Features
 
 - Insert and delete lines
